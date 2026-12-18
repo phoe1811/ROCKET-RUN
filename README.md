@@ -12,5 +12,7 @@ Changed my game because it was not working before and I tried to debug but it di
 <img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/95e48629-013f-4eff-9059-bc71f50a8ce2" />
 <img width="920" height="539" alt="image" src="https://github.com/user-attachments/assets/77023b7d-61f8-4bda-b0ba-a7666d30a5bf" />
 speed is so slow at 18 so I am going to make it double 
-From <img width="377" height="55" alt="image" src="https://github.com/user-attachments/assets/1e2cf55b-181f-44b2-84b2-4d7c24df57aa" />
-To <img width="273" height="64" alt="image" src="https://github.com/user-attachments/assets/bb037fac-a82a-4fbb-a543-8d3349b37c01" />
+From       <img width="377" height="55" alt="image" src="https://github.com/user-attachments/assets/1e2cf55b-181f-44b2-84b2-4d7c24df57aa" />
+
+
+To             <img width="273" height="64" alt="image" src="https://github.com/user-attachments/assets/bb037fac-a82a-4fbb-a543-8d3349b37c01" />

@@ -19,3 +19,9 @@ To             <img width="273" height="64" alt="image" src="https://github.com/
 I don't know how but its getting out of area also I will debug this or leave it like this
 
 <img width="818" height="415" alt="image" src="https://github.com/user-attachments/assets/131611d0-a97a-4cae-873a-b26128ea0ae0" />
+
+
+
+hey debugged it  
+<img width="921" height="517" alt="image" src="https://github.com/user-attachments/assets/5c334208-a626-4a7f-90d9-8087e46dd6a9" />
+the issue was in boundary lines ....

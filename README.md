@@ -1,4 +1,4 @@
-# STAR-RUN
+# ROCKET-RUN
 Star Run is a browser-based arcade game where you steer a red-and-yellow craft with W, A, S, and D toward a yellow star target and I have made it interesting by using my special trolling skills ad words .
 
 <img width="959" height="478" alt="image" src="https://github.com/user-attachments/assets/8d4b61e2-c04a-4729-bea5-812e1cdddeee" />

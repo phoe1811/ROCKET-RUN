@@ -8,3 +8,9 @@ Worked for almost 2.5 hrs and got till here
 <img width="950" height="497" alt="image" src="https://github.com/user-attachments/assets/39db14d1-5f6e-40f4-9f71-880cce886c4f" />
 
 Please go through my words yrr I thought a lot and then finalized to use some of taunting exam taglines and its fun nah, I like it I mean it's relatable.
+Changed my game because it was not working before and I tried to debug but it did' not worked so I did prototyping ( I am a hardware guy also) and deleted all the code and started writing again and I am here yet 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/95e48629-013f-4eff-9059-bc71f50a8ce2" />
+<img width="920" height="539" alt="image" src="https://github.com/user-attachments/assets/77023b7d-61f8-4bda-b0ba-a7666d30a5bf" />
+speed is so slow at 18 so I am going to make it double 
+From <img width="377" height="55" alt="image" src="https://github.com/user-attachments/assets/1e2cf55b-181f-44b2-84b2-4d7c24df57aa" />
+To <img width="273" height="64" alt="image" src="https://github.com/user-attachments/assets/bb037fac-a82a-4fbb-a543-8d3349b37c01" />

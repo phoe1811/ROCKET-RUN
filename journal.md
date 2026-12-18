@@ -17,3 +17,7 @@ FROM
 TO
 
  I don't know how but its getting out of area also I will debug this or leave it like this.
+
+
+
+ Till now I am able to fly my BOEING-747 and now I am going for the spawning of star like zombies in MC...

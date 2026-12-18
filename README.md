@@ -25,3 +25,8 @@ I don't know how but its getting out of area also I will debug this or leave it 
 hey debugged it  
 <img width="921" height="517" alt="image" src="https://github.com/user-attachments/assets/5c334208-a626-4a7f-90d9-8087e46dd6a9" />
 the issue was in boundary lines ....
+
+
+<img width="416" height="118" alt="image" src="https://github.com/user-attachments/assets/68f046b5-87a8-43c6-90de-a840aa90ff11" />
+
+

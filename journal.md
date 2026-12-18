@@ -9,3 +9,9 @@ Worked for almost 2.5 hrs and got till here
 
 
 Please go through my words yrr I thought a lot and then finalized to use some of taunting exam taglines and its fun nah, I like it I mean it's relatable.
+#DEC18
+Changed my game because it was not working before and I tried to debug but it did' not worked so I did prototyping ( I am a hardware guy also) and deleted all the code and started writing again and I am here yet
+And the speed is slow so I am going to double it 
+FROM
+
+TO

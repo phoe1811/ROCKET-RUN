@@ -16,3 +16,6 @@ From       <img width="377" height="55" alt="image" src="https://github.com/user
 
 
 To             <img width="273" height="64" alt="image" src="https://github.com/user-attachments/assets/bb037fac-a82a-4fbb-a543-8d3349b37c01" />
+I don't know how but its getting out of area also I will debug this or leave it like this
+
+<img width="818" height="415" alt="image" src="https://github.com/user-attachments/assets/131611d0-a97a-4cae-873a-b26128ea0ae0" />

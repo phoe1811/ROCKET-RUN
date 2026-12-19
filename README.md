@@ -29,4 +29,17 @@ the issue was in boundary lines ....
 
 <img width="416" height="118" alt="image" src="https://github.com/user-attachments/assets/68f046b5-87a8-43c6-90de-a840aa90ff11" />
 
+Its done Damn in whole 6hr  6mins damn        <img width="238" height="35" alt="image" src="https://github.com/user-attachments/assets/b239488b-6a1d-47b9-bb6a-af1458c8a998" />
+
+
+
+
+It's pic
+ 
+
+<img width="899" height="497" alt="image" src="https://github.com/user-attachments/assets/7edbabe2-2d66-4902-bef9-d6fb52c0e46a" />
+
+
+
+<img width="916" height="497" alt="image" src="https://github.com/user-attachments/assets/642eb0a9-77ba-4502-90c2-1390b646f34f" />
 

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>ROCKET RUN</title>
+    <style>
+      *{
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display:flex;
+        justify-content:center;
+        align-items: center;}
+        #PLAYGROUND {
+          position: relative;
+          width: 490px;
+          height: 490px;
+          background-color:rgb(255, 168, 127);
+          border: 4px solid rgb(106, 47, 255);
+          border-radius: 20px;
+        }
+        #BOEING-747 {
+          position: absolute;
+          width: 53px;
+          height: 53px;
+          left: 225px;
+          top: 225px;
+        }
+        #ROCKET {
+          position: absolute;
+          width: 37px;
+          height: 38px;
+          font-size:35px;
+
+        }
+       #RESTART {
+         position: absolute;
+         top: 50px;
+         left: 10px;
+         padding: 8px;
+         background-color: rgb(106, 47, 255);
+         color: white;
+         border: none;
+         border-radius: 8px;
+         cursor: pointer;
+       }
+     </style>
+    </head>
+    <body>
+      <main>
+        <section id="PLAYGROUND">
+          <div id="TIMER">Time: 33</div>
+          <div id="SCORE">Score: 0</div>
+          <button id="RESTART">RESTART GAME</button>
+          <svg id="BOEING-747" viewBox="0 0 53 53"  width="53" height="53">
+        <polygon points="48,25,30,23,24,6 17,6 19,22 6,23 6,28 19,29 17,44 22,44 22,29" fill="blue" />
+          </svg>
+        <div id="ROCKET">🚀</div>
+        
+        </section>
+      </main>
+    <script>
+      const air = document.getElementById("BOEING-747");
+      const wararena = document.getElementById("PLAYGROUND");
+      const rocket = document.getElementById("ROCKET");
+      const timerDisplay = document.getElementById("TIMER");
+      const scoreDisplay = document.getElementById("SCORE");      
+      const restartButton = document.getElementById("RESTART");
+      let gameTime = 33;
+      let gameRunning = true;
+      let score = 0;
+
+    function spawnRocket() {
+      let randomX = Math.floor(Math.random() * 445);
+      let randomY = Math.floor(Math.random() * 444);
+
+      rocket.style.left = randomX + "px";
+      rocket.style.top = randomY + "px";
+            }
+
+      let speed = 36;
+      let airX = 225;
+      let airY = 225;
+
+      spawnRocket();
+      function checkCollision() {
+        let airRect = air.getBoundingClientRect();
+        let rocketRect = rocket.getBoundingClientRect();
+
+        if (
+          airRect.left < rocketRect.right &&
+          airRect.right > rocketRect.left &&
+          airRect.top < rocketRect.bottom &&
+          airRect.bottom > rocketRect.top
+        ) {
+          score = score + 1;
+          scoreDisplay.textContent = "Score: " + score;
+          spawnRocket();
+        }
+      }
+      function updateAir() {
+          air.style.left = airX + "px";
+          air.style.top = airY + "px";
+                }
+      updateAir();
+                function updateTimer() {
+  gameTime--;
+
+  timerDisplay.textContent = "Time: " + gameTime;
+
+  if (gameTime <= 0) {
+    gameTime = 0;
+    gameRunning = false;
+    timerDisplay.textContent = "Time: 0";
+    clearInterval(timerInterval);
+    alert("YOU ARE DONE!");
+  }
+}
+
+     let timerInterval = setInterval(updateTimer, 1000);
+     restartButton.addEventListener("click", function () {
+  clearInterval(timerInterval);
+
+  gameTime = 33;
+  score = 0;
+  gameRunning = true;
+
+  airX = 225;
+  airY = 225;
+
+  timerDisplay.textContent = "Time: 33";
+  scoreDisplay.textContent = "Score: 0";
+
+  updateAir();
+  spawnRocket();
+
+  timerInterval = setInterval(updateTimer, 1000);
+});
+      document.addEventListener("keydown", function (event) {
+        if (gameRunning === false) {
+      return;
+    }
+
+      
+        if (event.key === "ArrowUp" || event.key === "w") {
+          airY -= speed;
+        }
+        if (event.key === "ArrowDown" || event.key === "s") {
+          airY += speed;
+                  }
+        if (event.key === "ArrowLeft" || event.key ===  "a") {
+          airX -= speed;
+        }
+        if (event.key === "ArrowRight" || event.key === "d") {
+          airX += speed;
+        }
+           
+        if (airX < 0) {
+          airX = 0;
+        }
+        if (airY < 0) {
+          airY = 0;
+        }
+        if (airX > 433) {
+        airX = 433;
+        } 
+        if (airY > 433) {
+        airY = 433;
+        }
+         updateAir();
+        checkCollision();
+      });
+      </script>
+    </body>

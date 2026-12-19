@@ -1,5 +1,7 @@
 # ROCKET-RUN
-Star Run is a browser-based arcade game where you steer a red-and-yellow craft with W, A, S, and D toward a yellow star target and I have made it interesting by using my special trolling skills ad words .
+
+ROCKET Run is a browser-based arcade game where you steer a blue plane with W, A, S, and D toward a ROCKET target .
+ It is my first fully software game made by me which includes a rocket ( sticker) and a plane which is made in html itself and it was an interesting project I know it took time for making it but it was my first one So I think its alright. Note for Reviewer I have used Ai help for debugs and and some help but it is in 30 % limit Ig .
 
 <img width="959" height="478" alt="image" src="https://github.com/user-attachments/assets/8d4b61e2-c04a-4729-bea5-812e1cdddeee" />
 
